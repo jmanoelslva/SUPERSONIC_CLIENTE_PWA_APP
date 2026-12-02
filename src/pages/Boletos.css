@@ -43,7 +43,7 @@
   flex-shrink: 0;
   min-width: 20px;
   padding: 0 6px;
-  border-radius: 10px;
+  border-radius: var(--raio-md);
   font-size: 11px;
   font-weight: 800;
   line-height: 18px;
@@ -152,7 +152,7 @@
 }
 
 /* Vencimento à esquerda, valor à direita, lado a lado — em vez de
-   empilhados, dá pra ver as duas informações mais importantes do boleto
+   empilhados, dá para ver as duas informações mais importantes do boleto
    de uma vez, sem precisar ler o card inteiro de cima a baixo. */
 .boleto-vencimento-valor {
   display: flex;
@@ -236,7 +236,7 @@
   min-height: 32px;
   padding: 6px 12px;
   border: none;
-  border-radius: 14px;
+  border-radius: var(--raio-lg);
   font-size: 12px;
   font-weight: 700;
   cursor: pointer;
@@ -259,12 +259,12 @@
   justify-content: center;
   gap: 6px;
   /* 44px = alvo de toque mínimo recomendado (WCAG 2.5.5 / Material Design) —
-     eram 36px, pequeno demais pra tocar com conforto/precisão no celular.
-     min-height (não height fixo) pra rótulos longos poderem quebrar em
+     eram 36px, pequeno demais para tocar com conforto/precisão no celular.
+     min-height (não height fixo) para rótulos longos poderem quebrar em
      duas linhas numa coluna estreita sem cortar o texto. */
   min-height: 44px;
   padding: 8px 14px;
-  border-radius: 22px;
+  border-radius: var(--raio-xl);
   border: 1px solid transparent;
   font-size: 14px;
   font-weight: 600;
